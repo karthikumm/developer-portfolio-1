@@ -1,0 +1,96 @@
+LINUX COMMANDS AND OUTPUT DOCUMENTATION
+=======================================
+
+Student: Mayank kumar
+Roll Number: 2601010054
+Course: B.Tech CSE
+
+1. whoami
+Output: mayan
+
+2. date
+Output: Sat Dec 5 12:55:34 IST 2026
+
+3. hostname
+Output: LAPTOP-SKSV2T3J
+
+4. uname -a
+Output:
+MINGW64_NT-10.0-26300 LAPTOP-SKSV2T3J
+3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+
+5. pwd
+Output:
+/c/Users/mayan/cse103_lab/LAB3/my_first_repo/developer-portfolio
+
+6. df -h
+Output:
+C:/Program Files/Git 375G 82G 294G 22%
+M: 100G 2.3G 98G 3%
+
+7. CPU Information
+Command: grep -m 1 'model name' /proc/cpuinfo
+Output: Intel(R) Core(TM) Ultra 5 225H
+
+8. Memory Information
+Command: grep -E 'MemTotal|MemFree|SwapTotal|SwapFree' /proc/meminfo
+
+MemTotal: 15979112 kB
+MemFree: 7099616 kB
+SwapTotal: 1048576 kB
+SwapFree: 996340 kB
+
+9. Process Information
+Command: ps
+
+Output:
+PID  PPID  COMMAND
+1517 1309  /usr/bin/ps
+1309 1308  /usr/bin/bash
+1308 1     /usr/bin/mintty
+
+10. Available Commands
+jq: Installed
+tar: Installed
+lscpu: Not installed
+free: Not installed
+top: Not installed
+
+DECIMAL TO BINARY CONVERSION
+============================
+
+Convert decimal 75 into binary.
+
+75 / 2 = 37 remainder 1
+37 / 2 = 18 remainder 1
+18 / 2 = 9  remainder 0
+9 / 2  = 4  remainder 1
+4 / 2  = 2  remainder 0
+2 / 2  = 1  remainder 0
+1 / 2  = 0  remainder 1
+
+Read remainders from bottom to top.
+
+Answer: 75 = 1001011 (Binary)
+
+BINARY TO DECIMAL CONVERSION
+============================
+
+Convert binary 110101 into decimal.
+
+110101
+= 1*2^5 + 1*2^4 + 0*2^3
+  + 1*2^2 + 0*2^1 + 1*2^0
+
+= 32 + 16 + 0 + 4 + 0 + 1
+
+Answer: 110101 = 53 (Decimal)
+
+CONCLUSION
+==========
+
+I practised basic Linux commands, system information,
+process listing, memory inspection and number conversions.
+
+Note: Commands were tested in Git Bash on Windows.
+Some commands require a full Linux environment.
