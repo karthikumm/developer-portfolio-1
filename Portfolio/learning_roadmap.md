@@ -1,6 +1,6 @@
 # My Learning Roadmap
 
-**Name:** B. Teja Sai Karthik  
+**Name:** Mayank Kumar 
 **Course:** B.Tech Computer Science and Engineering  
 **University:** K.R. Mangalam University  
 **Career Goal:** Cybersecurity Professional
