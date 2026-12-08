@@ -1,13 +1,19 @@
-cd /c/Users/mayan/OneDrive/Desktop/developer-portfolio
-
-cat > index.html <<'EOF'
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mayank kumar| Developer Portfolio</title>
+    <title>Mayank Kumar | Developer Portfolio</title>
     <style>
+        :root {
+            --navy: #172554;
+            --blue: #1d4ed8;
+            --surface: #ffffff;
+            --background: #f4f6fb;
+            --text: #222222;
+            --border: #dfe4ee;
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -16,13 +22,19 @@ cat > index.html <<'EOF'
 
         body {
             font-family: Arial, sans-serif;
-            background: #f4f6fb;
-            color: #222;
+            background: var(--background);
+            color: var(--text);
             line-height: 1.6;
         }
 
+        img,
+        video {
+            max-width: 100%;
+            height: auto;
+        }
+
         header {
-            background: #172554;
+            background: var(--navy);
             color: white;
             text-align: center;
             padding: 55px 20px;
@@ -38,20 +50,22 @@ cat > index.html <<'EOF'
         }
 
         main {
+            width: 100%;
             max-width: 900px;
             margin: auto;
             padding: 25px 18px;
         }
 
         section {
-            background: white;
+            background: var(--surface);
             margin: 20px 0;
             padding: 25px;
             border-radius: 12px;
+            border: 1px solid var(--border);
         }
 
         h2 {
-            color: #172554;
+            color: var(--navy);
             margin-bottom: 15px;
         }
 
@@ -69,13 +83,13 @@ cat > index.html <<'EOF'
         }
 
         .project {
-            border: 1px solid #ddd;
+            border: 1px solid var(--border);
             padding: 18px;
             border-radius: 10px;
         }
 
         a {
-            color: #1d4ed8;
+            color: var(--blue);
             text-decoration: none;
         }
 
@@ -85,16 +99,88 @@ cat > index.html <<'EOF'
 
         footer {
             text-align: center;
-            background: #172554;
+            background: var(--navy);
             color: white;
             padding: 18px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 38px 16px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            header p {
+                font-size: 15px;
+            }
+
+            main {
+                padding: 12px;
+            }
+
+            section {
+                margin: 12px 0;
+                padding: 20px 16px;
+                border-radius: 10px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            .skills {
+                gap: 8px;
+            }
+
+            .skills span {
+                max-width: 100%;
+                font-size: 14px;
+                padding: 7px 11px;
+            }
+
+            .project {
+                padding: 16px;
+            }
+
+            a {
+                display: inline-block;
+                min-height: 44px;
+                line-height: 44px;
+            }
+
+            footer {
+                padding: 16px 12px;
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 360px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            main {
+                padding: 8px;
+            }
+
+            section {
+                padding: 16px 12px;
+            }
+
+            .skills span {
+                width: 100%;
+                text-align: center;
+            }
         }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>Mayank kumar</h1>
+        <h1>Mayank Kumar</h1>
         <p>B.Tech Computer Science and Engineering</p>
         <p>K.R. Mangalam University | Expected Graduation: 2030</p>
     </header>
@@ -163,4 +249,3 @@ cat > index.html <<'EOF'
 
 </body>
 </html>
-EOF
